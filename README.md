@@ -17,7 +17,7 @@
 - 🤖 **AI / LLM Profile (`llms.txt`):** https://bourne2003.github.io/llms.txt
 
 ### Connect
-- **LinkedIn:** https://www.linkedin.com/in/tiraphong-nantapan-859ab7455
+- **LinkedIn:** https://www.linkedin.com/in/tiraphong-nantapan
 - **Facebook:** https://www.facebook.com/Bourne2003/
 - **Instagram:** https://www.instagram.com/_tai.to_03
 - **GitHub:** https://github.com/Bourne2003
