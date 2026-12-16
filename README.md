@@ -14,6 +14,7 @@
 - 📘 **OOW Training Notebook (IMO 7.03 · 36 Chapters):** https://bourne2003.github.io/Marnie-OOW-IMO_7.03-TRB/
 - 📔 **Personal Minimal Diary:** https://bourne2003.github.io/personal-minimal-diary/
 - 🖼️ **Photo Archive:** https://bourne2003.github.io/personal-minimal-diary/photos.html
+- 🚢 **Class V Personal Logbook:** https://bourne2003.github.io/Class-V/
 - 🤖 **AI / LLM Profile (`llms.txt`):** https://bourne2003.github.io/llms.txt
 
 ### Connect
