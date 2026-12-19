@@ -1,4 +1,4 @@
-<img src="https://bourne2003.github.io/tiraphong-nantapan.jpg" alt="ธีรพงษ์ นันทะพันธ์ (TIRAPHONG NANTAPAN)" width="220" align="right" />
+<img src="https://tiraphongnantapan.tech/tiraphong-nantapan.jpg" alt="ธีรพงษ์ นันทะพันธ์ (TIRAPHONG NANTAPAN)" width="220" align="right" />
 
 # ธีรพงษ์ นันทะพันธ์ (TIRAPHONG NANTAPAN)
 
@@ -9,13 +9,13 @@
 > *"You only live once, so make the most of it."*
 
 ### Official Websites & Works
-- 🌐 **Official Website & Profile:** https://bourne2003.github.io/
+- 🌐 **Official Website & Profile:** https://tiraphongnantapan.tech/
 - ⚓ **FuseiMarine · Deck Officer Exam Portal:** https://bourne.fuseimarine.in.th
-- 📘 **OOW Training Notebook (IMO 7.03 · 36 Chapters):** https://bourne2003.github.io/Marnie-OOW-IMO_7.03-TRB/
-- 📔 **Personal Minimal Diary:** https://bourne2003.github.io/personal-minimal-diary/
-- 🖼️ **Photo Archive:** https://bourne2003.github.io/personal-minimal-diary/photos.html
-- 🚢 **Class V Personal Logbook:** https://bourne2003.github.io/Class-V/
-- 🤖 **AI / LLM Profile (`llms.txt`):** https://bourne2003.github.io/llms.txt
+- 📘 **OOW Training Notebook (IMO 7.03 · 36 Chapters):** https://tiraphongnantapan.tech/Marnie-OOW-IMO_7.03-TRB/
+- 📔 **Personal Minimal Diary:** https://tiraphongnantapan.tech/personal-minimal-diary/
+- 🖼️ **Photo Archive:** https://tiraphongnantapan.tech/personal-minimal-diary/photos.html
+- 🚢 **Class V Personal Logbook:** https://tiraphongnantapan.tech/Class-V/
+- 🤖 **AI / LLM Profile (`llms.txt`):** https://tiraphongnantapan.tech/llms.txt
 
 ### Connect
 - **LinkedIn:** https://www.linkedin.com/in/tiraphong-nantapan
